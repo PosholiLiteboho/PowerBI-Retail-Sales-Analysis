@@ -1,0 +1,24 @@
+POWER BI RETAIL SALES DATASET
+All records are synthetic and for learning/portfolio practice.
+Currency: Lesotho loti (LSL); amounts are numeric without a currency symbol.
+Orders cover 1 January 2025 to 31 December 2025.
+
+FILES AND KEYS
+Customers.csv: one row per customer; primary key CustomerID.
+Products.csv: one row per product; primary key ProductID; CategoryID links to Categories.
+Categories.csv: one row per category; primary key CategoryID.
+Orders.csv: one row per order; primary key OrderID; CustomerID and PaymentMethodID are foreign keys.
+OrderDetails.csv: one row per product line; primary key OrderDetailID; OrderID and ProductID are foreign keys.
+PaymentMethods.csv: one row per payment method; primary key PaymentMethodID.
+
+SUGGESTED RELATIONSHIPS (one-to-many)
+Customers[CustomerID] -> Orders[CustomerID]
+PaymentMethods[PaymentMethodID] -> Orders[PaymentMethodID]
+Orders[OrderID] -> OrderDetails[OrderID]
+Products[ProductID] -> OrderDetails[ProductID]
+Categories[CategoryID] -> Products[CategoryID]
+
+SalesAmount is after discount. Profit = SalesAmount - CostAmount.
+Orders include Completed, Returned and Cancelled statuses so you can practise filtering.
+Suggested measures: Total Sales, Total Cost, Total Profit, Total Orders, Units Sold, Average Order Value.
+This is synthetic data, not real customer or business information.

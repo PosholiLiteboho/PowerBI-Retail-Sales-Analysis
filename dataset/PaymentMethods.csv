@@ -1,0 +1,5 @@
+PaymentMethodID,PaymentMethod
+PAY01,Cash
+PAY02,Card
+PAY03,Mobile Money
+PAY04,Bank Transfer

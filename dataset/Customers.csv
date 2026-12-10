@@ -1,0 +1,181 @@
+CustomerID,CustomerName,Town,Region,CustomerSegment,JoinDate
+CUST0001,Kabelo Mokoena,Berea,Berea,Individual,2024-05-22
+CUST0002,Kabelo Mokhothu,Mokhotlong,Mokhotlong,Individual,2025-03-08
+CUST0003,Mpho Mokoena,Teyateyaneng,Teyateyaneng,Individual,2025-06-01
+CUST0004,Thabo Khumalo,Leribe,Leribe,Small Business,2025-12-19
+CUST0005,Puleng Thabane,Butha-Buthe,Butha-Buthe,Individual,2024-01-07
+CUST0006,Palesa Radebe,Quthing,Quthing,Individual,2024-06-08
+CUST0007,Teboho Phiri,Teyateyaneng,Teyateyaneng,Individual,2024-04-09
+CUST0008,Boitumelo Phiri,Qacha's Nek,Qacha's Nek,Individual,2024-02-14
+CUST0009,Karabo Khumalo,Teyateyaneng,Teyateyaneng,Corporate,2025-01-22
+CUST0010,Lerato Khumalo,Berea,Berea,Small Business,2025-09-25
+CUST0011,Boitumelo Sechele,Leribe,Leribe,Small Business,2024-02-16
+CUST0012,Refiloe Ndlovu,Teyateyaneng,Teyateyaneng,Small Business,2024-04-13
+CUST0013,Lebohang Ndlovu,Butha-Buthe,Butha-Buthe,Individual,2025-01-08
+CUST0014,Palesa Phiri,Mohale's Hoek,Mohale's Hoek,Individual,2024-09-30
+CUST0015,Lerato Sechele,Mafeteng,Mafeteng,Individual,2024-09-07
+CUST0016,Palesa Mabaso,Quthing,Quthing,Individual,2025-10-17
+CUST0017,Refiloe Mokhothu,Mohale's Hoek,Mohale's Hoek,Small Business,2024-02-27
+CUST0018,Refiloe Mokoena,Mohale's Hoek,Mohale's Hoek,Individual,2024-03-08
+CUST0019,Teboho Sechele,Mohale's Hoek,Mohale's Hoek,Individual,2025-05-26
+CUST0020,Lebohang Mokhothu,Butha-Buthe,Butha-Buthe,Individual,2024-05-22
+CUST0021,Refiloe Radebe,Mokhotlong,Mokhotlong,Individual,2025-08-21
+CUST0022,Puleng Sechele,Quthing,Quthing,Individual,2024-05-21
+CUST0023,Mamello Molefe,Maseru,Maseru,Small Business,2024-06-05
+CUST0024,Palesa Mokhothu,Quthing,Quthing,Individual,2025-01-29
+CUST0025,Lebohang Sechele,Butha-Buthe,Butha-Buthe,Individual,2025-07-20
+CUST0026,Thabo Mokhothu,Teyateyaneng,Teyateyaneng,Small Business,2025-07-03
+CUST0027,Lineo Mokhothu,Mohale's Hoek,Mohale's Hoek,Individual,2025-03-21
+CUST0028,Palesa Mabaso,Maseru,Maseru,Corporate,2024-09-26
+CUST0029,Palesa Khumalo,Teyateyaneng,Teyateyaneng,Small Business,2024-11-01
+CUST0030,Teboho Mofokeng,Mohale's Hoek,Mohale's Hoek,Small Business,2025-07-06
+CUST0031,Thabo Sechele,Mohale's Hoek,Mohale's Hoek,Individual,2024-04-24
+CUST0032,Boitumelo Ndlovu,Leribe,Leribe,Individual,2025-08-03
+CUST0033,Lerato Molefe,Butha-Buthe,Butha-Buthe,Small Business,2025-06-29
+CUST0034,Nthabiseng Mofokeng,Butha-Buthe,Butha-Buthe,Corporate,2024-06-18
+CUST0035,Lineo Khumalo,Qacha's Nek,Qacha's Nek,Individual,2024-08-04
+CUST0036,Teboho Radebe,Berea,Berea,Individual,2025-11-18
+CUST0037,Boitumelo Mabaso,Mokhotlong,Mokhotlong,Individual,2024-09-10
+CUST0038,Refiloe Molefe,Mohale's Hoek,Mohale's Hoek,Individual,2025-07-21
+CUST0039,Refiloe Sechele,Leribe,Leribe,Individual,2025-12-25
+CUST0040,Mpho Thabane,Teyateyaneng,Teyateyaneng,Corporate,2024-12-04
+CUST0041,Lerato Khumalo,Leribe,Leribe,Individual,2025-05-12
+CUST0042,Teboho Khumalo,Mafeteng,Mafeteng,Small Business,2025-08-07
+CUST0043,Mamello Thabane,Butha-Buthe,Butha-Buthe,Small Business,2024-07-13
+CUST0044,Kabelo Molefe,Quthing,Quthing,Individual,2025-02-24
+CUST0045,Karabo Radebe,Maseru,Maseru,Small Business,2025-10-23
+CUST0046,Kabelo Mokoena,Quthing,Quthing,Small Business,2024-04-21
+CUST0047,Refiloe Thabane,Leribe,Leribe,Individual,2024-05-23
+CUST0048,Puleng Mofokeng,Berea,Berea,Individual,2024-03-18
+CUST0049,Karabo Khumalo,Teyateyaneng,Teyateyaneng,Individual,2025-07-07
+CUST0050,Thabo Molefe,Leribe,Leribe,Individual,2025-05-12
+CUST0051,Mamello Thabane,Quthing,Quthing,Corporate,2024-06-17
+CUST0052,Lebohang Mokoena,Quthing,Quthing,Individual,2025-04-10
+CUST0053,Khotso Motsamai,Mokhotlong,Mokhotlong,Small Business,2025-05-13
+CUST0054,Nthabiseng Thabane,Berea,Berea,Individual,2024-02-29
+CUST0055,Mpho Radebe,Mohale's Hoek,Mohale's Hoek,Individual,2025-08-21
+CUST0056,Mamello Khumalo,Mokhotlong,Mokhotlong,Individual,2025-06-04
+CUST0057,Lerato Mofokeng,Teyateyaneng,Teyateyaneng,Individual,2025-11-22
+CUST0058,Refiloe Motsamai,Teyateyaneng,Teyateyaneng,Corporate,2025-08-06
+CUST0059,Refiloe Sechele,Qacha's Nek,Qacha's Nek,Individual,2024-03-24
+CUST0060,Puleng Mokhothu,Qacha's Nek,Qacha's Nek,Individual,2024-11-19
+CUST0061,Lineo Thabane,Mohale's Hoek,Mohale's Hoek,Individual,2025-02-09
+CUST0062,Nthabiseng Mokhothu,Berea,Berea,Individual,2024-03-15
+CUST0063,Thabo Mabaso,Qacha's Nek,Qacha's Nek,Corporate,2024-04-12
+CUST0064,Lerato Khumalo,Leribe,Leribe,Individual,2024-05-15
+CUST0065,Boitumelo Molefe,Leribe,Leribe,Individual,2024-06-10
+CUST0066,Karabo Khumalo,Berea,Berea,Individual,2025-10-31
+CUST0067,Thabo Mokhothu,Mokhotlong,Mokhotlong,Individual,2025-11-10
+CUST0068,Kabelo Mofokeng,Berea,Berea,Individual,2024-04-19
+CUST0069,Nthabiseng Ndlovu,Berea,Berea,Individual,2024-12-17
+CUST0070,Teboho Mokhothu,Berea,Berea,Individual,2024-09-14
+CUST0071,Mpho Molefe,Quthing,Quthing,Small Business,2024-02-15
+CUST0072,Thabo Phiri,Mafeteng,Mafeteng,Individual,2024-09-25
+CUST0073,Palesa Radebe,Butha-Buthe,Butha-Buthe,Individual,2025-03-13
+CUST0074,Thabo Molefe,Teyateyaneng,Teyateyaneng,Corporate,2025-12-08
+CUST0075,Nthabiseng Khumalo,Maseru,Maseru,Small Business,2025-08-19
+CUST0076,Nthabiseng Motsamai,Mafeteng,Mafeteng,Individual,2025-01-08
+CUST0077,Mpho Phiri,Leribe,Leribe,Small Business,2025-11-13
+CUST0078,Kabelo Phiri,Mokhotlong,Mokhotlong,Small Business,2025-02-20
+CUST0079,Nthabiseng Thabane,Mafeteng,Mafeteng,Corporate,2024-06-30
+CUST0080,Puleng Mokoena,Mafeteng,Mafeteng,Small Business,2024-12-06
+CUST0081,Puleng Mokhothu,Leribe,Leribe,Individual,2025-12-19
+CUST0082,Kabelo Motsamai,Maseru,Maseru,Small Business,2024-08-15
+CUST0083,Teboho Mabaso,Mohale's Hoek,Mohale's Hoek,Individual,2024-08-21
+CUST0084,Refiloe Mokoena,Leribe,Leribe,Individual,2024-10-12
+CUST0085,Lerato Ndlovu,Mohale's Hoek,Mohale's Hoek,Individual,2025-02-13
+CUST0086,Neo Mokoena,Teyateyaneng,Teyateyaneng,Small Business,2024-09-24
+CUST0087,Palesa Sechele,Berea,Berea,Individual,2025-09-02
+CUST0088,Puleng Phiri,Mohale's Hoek,Mohale's Hoek,Individual,2025-06-07
+CUST0089,Kabelo Motsamai,Qacha's Nek,Qacha's Nek,Individual,2024-02-15
+CUST0090,Puleng Mokoena,Mokhotlong,Mokhotlong,Corporate,2025-07-05
+CUST0091,Teboho Phiri,Quthing,Quthing,Individual,2025-11-11
+CUST0092,Neo Sechele,Mohale's Hoek,Mohale's Hoek,Small Business,2024-05-07
+CUST0093,Khotso Khumalo,Berea,Berea,Small Business,2024-11-30
+CUST0094,Lebohang Radebe,Berea,Berea,Individual,2024-07-15
+CUST0095,Puleng Mokhothu,Quthing,Quthing,Small Business,2024-06-27
+CUST0096,Khotso Motsamai,Mokhotlong,Mokhotlong,Small Business,2024-11-07
+CUST0097,Khotso Thabane,Quthing,Quthing,Small Business,2025-09-13
+CUST0098,Neo Mabaso,Butha-Buthe,Butha-Buthe,Individual,2024-08-06
+CUST0099,Mamello Radebe,Mafeteng,Mafeteng,Small Business,2024-10-17
+CUST0100,Neo Molefe,Leribe,Leribe,Small Business,2024-08-18
+CUST0101,Teboho Mofokeng,Maseru,Maseru,Individual,2025-05-01
+CUST0102,Lerato Mabaso,Quthing,Quthing,Small Business,2025-08-12
+CUST0103,Teboho Radebe,Quthing,Quthing,Individual,2024-09-06
+CUST0104,Nthabiseng Mokhothu,Maseru,Maseru,Small Business,2024-04-19
+CUST0105,Puleng Thabane,Mafeteng,Mafeteng,Small Business,2025-12-13
+CUST0106,Karabo Mokoena,Mokhotlong,Mokhotlong,Individual,2024-05-04
+CUST0107,Karabo Mofokeng,Butha-Buthe,Butha-Buthe,Small Business,2025-07-26
+CUST0108,Neo Mabaso,Qacha's Nek,Qacha's Nek,Small Business,2025-05-31
+CUST0109,Puleng Khumalo,Butha-Buthe,Butha-Buthe,Small Business,2025-05-01
+CUST0110,Karabo Ndlovu,Leribe,Leribe,Small Business,2024-10-10
+CUST0111,Mamello Mokhothu,Leribe,Leribe,Individual,2024-03-20
+CUST0112,Khotso Thabane,Berea,Berea,Individual,2025-07-07
+CUST0113,Lerato Mofokeng,Mafeteng,Mafeteng,Individual,2025-12-11
+CUST0114,Nthabiseng Radebe,Leribe,Leribe,Individual,2025-02-21
+CUST0115,Neo Khumalo,Butha-Buthe,Butha-Buthe,Individual,2024-07-30
+CUST0116,Puleng Motsamai,Qacha's Nek,Qacha's Nek,Corporate,2024-01-21
+CUST0117,Lebohang Mabaso,Maseru,Maseru,Corporate,2024-11-01
+CUST0118,Lebohang Motsamai,Mokhotlong,Mokhotlong,Small Business,2025-07-13
+CUST0119,Refiloe Mabaso,Leribe,Leribe,Individual,2025-05-12
+CUST0120,Thabo Motsamai,Mohale's Hoek,Mohale's Hoek,Small Business,2025-02-18
+CUST0121,Palesa Mabaso,Mafeteng,Mafeteng,Corporate,2025-06-30
+CUST0122,Thabo Motsamai,Qacha's Nek,Qacha's Nek,Individual,2024-01-28
+CUST0123,Lerato Mokhothu,Quthing,Quthing,Individual,2025-04-17
+CUST0124,Palesa Mokoena,Berea,Berea,Individual,2024-08-04
+CUST0125,Karabo Phiri,Mohale's Hoek,Mohale's Hoek,Small Business,2025-01-23
+CUST0126,Lineo Motsamai,Berea,Berea,Small Business,2025-04-26
+CUST0127,Thabo Radebe,Mokhotlong,Mokhotlong,Individual,2024-12-24
+CUST0128,Refiloe Mokhothu,Teyateyaneng,Teyateyaneng,Small Business,2025-10-29
+CUST0129,Mpho Mokoena,Leribe,Leribe,Individual,2024-01-21
+CUST0130,Nthabiseng Thabane,Mafeteng,Mafeteng,Individual,2024-04-27
+CUST0131,Teboho Mabaso,Berea,Berea,Small Business,2024-06-20
+CUST0132,Kabelo Mofokeng,Berea,Berea,Individual,2024-01-27
+CUST0133,Khotso Sechele,Quthing,Quthing,Individual,2024-07-22
+CUST0134,Lerato Sechele,Leribe,Leribe,Individual,2024-11-04
+CUST0135,Kabelo Sechele,Maseru,Maseru,Individual,2025-03-14
+CUST0136,Boitumelo Molefe,Mokhotlong,Mokhotlong,Individual,2024-01-13
+CUST0137,Puleng Mabaso,Teyateyaneng,Teyateyaneng,Individual,2025-01-05
+CUST0138,Karabo Radebe,Mafeteng,Mafeteng,Individual,2025-06-18
+CUST0139,Lineo Sechele,Mokhotlong,Mokhotlong,Small Business,2025-04-21
+CUST0140,Puleng Radebe,Qacha's Nek,Qacha's Nek,Individual,2024-09-08
+CUST0141,Lerato Ndlovu,Butha-Buthe,Butha-Buthe,Individual,2025-04-20
+CUST0142,Lebohang Phiri,Maseru,Maseru,Individual,2024-11-28
+CUST0143,Palesa Mabaso,Leribe,Leribe,Individual,2024-09-21
+CUST0144,Neo Ndlovu,Qacha's Nek,Qacha's Nek,Small Business,2024-10-09
+CUST0145,Thabo Khumalo,Leribe,Leribe,Individual,2025-02-20
+CUST0146,Mamello Khumalo,Leribe,Leribe,Small Business,2025-10-23
+CUST0147,Mamello Mabaso,Maseru,Maseru,Individual,2024-08-14
+CUST0148,Lebohang Radebe,Leribe,Leribe,Individual,2025-08-18
+CUST0149,Boitumelo Mabaso,Mokhotlong,Mokhotlong,Individual,2025-03-11
+CUST0150,Neo Phiri,Butha-Buthe,Butha-Buthe,Individual,2024-09-14
+CUST0151,Refiloe Molefe,Leribe,Leribe,Individual,2025-07-02
+CUST0152,Palesa Thabane,Leribe,Leribe,Small Business,2024-10-10
+CUST0153,Khotso Molefe,Leribe,Leribe,Individual,2025-01-04
+CUST0154,Palesa Ndlovu,Maseru,Maseru,Small Business,2024-05-09
+CUST0155,Lineo Mokoena,Maseru,Maseru,Individual,2025-12-15
+CUST0156,Nthabiseng Mokhothu,Butha-Buthe,Butha-Buthe,Individual,2024-01-13
+CUST0157,Khotso Mabaso,Butha-Buthe,Butha-Buthe,Individual,2024-07-07
+CUST0158,Mpho Ndlovu,Butha-Buthe,Butha-Buthe,Individual,2024-03-07
+CUST0159,Lebohang Mabaso,Teyateyaneng,Teyateyaneng,Individual,2025-12-03
+CUST0160,Mpho Mofokeng,Mafeteng,Mafeteng,Small Business,2024-11-07
+CUST0161,Lerato Thabane,Teyateyaneng,Teyateyaneng,Individual,2025-03-02
+CUST0162,Refiloe Khumalo,Quthing,Quthing,Individual,2025-03-29
+CUST0163,Khotso Sechele,Quthing,Quthing,Individual,2025-09-27
+CUST0164,Mpho Sechele,Teyateyaneng,Teyateyaneng,Corporate,2024-07-31
+CUST0165,Teboho Ndlovu,Teyateyaneng,Teyateyaneng,Individual,2024-06-26
+CUST0166,Lerato Mofokeng,Maseru,Maseru,Individual,2025-12-06
+CUST0167,Mamello Ndlovu,Maseru,Maseru,Individual,2025-12-24
+CUST0168,Khotso Radebe,Butha-Buthe,Butha-Buthe,Individual,2024-08-27
+CUST0169,Lineo Mokhothu,Qacha's Nek,Qacha's Nek,Small Business,2024-07-21
+CUST0170,Puleng Molefe,Mokhotlong,Mokhotlong,Individual,2024-06-01
+CUST0171,Lineo Mofokeng,Teyateyaneng,Teyateyaneng,Individual,2024-11-10
+CUST0172,Khotso Mabaso,Teyateyaneng,Teyateyaneng,Individual,2024-11-07
+CUST0173,Lebohang Ndlovu,Mokhotlong,Mokhotlong,Individual,2025-03-24
+CUST0174,Lerato Sechele,Maseru,Maseru,Small Business,2024-11-26
+CUST0175,Lineo Mokoena,Teyateyaneng,Teyateyaneng,Individual,2025-11-21
+CUST0176,Thabo Mokhothu,Berea,Berea,Individual,2024-06-28
+CUST0177,Mamello Khumalo,Butha-Buthe,Butha-Buthe,Corporate,2024-07-04
+CUST0178,Puleng Mokhothu,Butha-Buthe,Butha-Buthe,Corporate,2025-04-26
+CUST0179,Boitumelo Motsamai,Mohale's Hoek,Mohale's Hoek,Individual,2024-04-17
+CUST0180,Palesa Phiri,Quthing,Quthing,Small Business,2024-10-22
