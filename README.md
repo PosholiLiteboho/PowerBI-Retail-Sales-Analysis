@@ -88,6 +88,7 @@ The dashboard provides a way to identify:
 ### Page 2: Product & Order Analysis
 ![Product & Order Analysis](images/Product_Order_Analysis.png)
 - Dataset CSV files – Source data used in the analysis.
+  [View Dataset](dataset/)
 
 ## Conclusion
 This project demonstrates the use of Power BI for data modelling, data transformation, DAX calculations, interactive visualisation, and business performance analysis. It forms part of my data analytics portfolio, showcasing practical skills in turning retail data into actionable insights.
