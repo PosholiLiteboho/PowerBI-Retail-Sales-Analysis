@@ -83,6 +83,10 @@ The dashboard provides a way to identify:
 - `Retail_Sales_Analysis.pbix` – Editable Power BI report.
 - `Retail_Sales_Analysis.pdf` – Exported dashboard report.
 - `images/` – Dashboard screenshots.
+- ### Page 1: Retail Sales Dashboard
+![Retail Sales Dashboard](images/Retail_Sales_Dashboard.png)
+### Page 2: Product & Order Analysis
+![Product & Order Analysis](images/Product_Order_Analysis.png)
 - Dataset CSV files – Source data used in the analysis.
 
 ## Conclusion
